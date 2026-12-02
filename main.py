@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
-"""Last Words at 1 Percent — make.fun one-liner entry. Prints the entry."""
-LINE = "I survived 37 open tabs, a podcast paused three days ago, and an alarm snoozed four times \u2014 tell the charger I did my best."
+"""Last Words at 1 Percent — make.fun one-liner entry. Prints the entry from entry.txt."""
+from pathlib import Path
+
+LINE = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8").strip()
 print(LINE)
